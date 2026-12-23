@@ -24,7 +24,7 @@ Solo hace falta Docker:
 ```
 scripts/build.sh         # build/tragabolas y build/tragabolas.exe
 scripts/build.sh site    # lo anterior y el sitio en build/site
-node --test tests/       # tests (Node 20 o más nuevo), después de compilar
+node --test tests/game.test.mjs    # tests (Node 20 o más nuevo), después de compilar
 ```
 
 Con `nasm`, `ld` y `x86_64-w64-mingw32-ld` instalados alcanza con `make`.
@@ -70,3 +70,14 @@ Cambios por ser de terminal:
 - El cocodrilo es ASCII y la pelota es medio bloque.
 - Las vidas van debajo del puntaje, donde el cocodrilo no las tapa.
 - `Ctrl+C` sale siempre.
+
+## Lecciones
+
+- Separar el juego de la plataforma con cuatro funciones alcanzó para tener tres versiones con un solo código.
+- Con la misma entrada, la salida del ELF en Linux y en el emulador tiene que ser idéntica byte a byte. Esa
+  comparación prueba el intérprete mejor que testear instrucciones sueltas.
+- Las flechas llegan como `ESC [ D`: leer byte a byte sin filtrarlas mueve al cocodrilo para el otro lado.
+
+## Próximos pasos
+
+- Más de una vida, récord y flechas: quedaron afuera para respetar el original.

@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: 22
       - run: scripts/build.sh site
-      - run: node --test tests/
+      - run: node --test tests/game.test.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/site

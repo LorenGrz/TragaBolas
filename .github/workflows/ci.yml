@@ -17,7 +17,7 @@ jobs:
           node-version: 22
       # nasm con -w+all -Werror hace de lint.
       - run: scripts/build.sh site
-      - run: node --test tests/
+      - run: node --test tests/game.test.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: tragabolas

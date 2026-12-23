@@ -18,7 +18,7 @@ Mapa de archivos, comandos y diferencias con el original: `README.md`.
 
 ## Verificar
 
-`scripts/build.sh site && node --test tests/`. NASM compila con `-w+all -Werror`. Los tests no cubren
+`scripts/build.sh site && node --test tests/game.test.mjs`. NASM compila con `-w+all -Werror`. Los tests no cubren
 `windows.asm`: un cambio ahí se prueba en una consola de Windows.
 
 ## Git
