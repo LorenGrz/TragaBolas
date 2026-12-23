@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TragaBolas: un juego en assembler, en la terminal</title>
+<meta name="description" content="Atrapá pelotitas con un cocodrilo. Juego de terminal escrito en assembler x86-64: el navegador ejecuta el mismo binario de Linux en un emulador.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐊</text></svg>">
+<link rel="stylesheet" href="vendor/xterm.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<h1 class="visually-hidden">TragaBolas</h1>
+<main>
+  <section class="window" aria-label="Terminal">
+    <div class="titlebar" aria-hidden="true">tragabolas</div>
+    <div id="terminal"></div>
+  </section>
+  <div class="keys" role="group" aria-label="Controles táctiles">
+    <button type="button" data-key="a" data-repeat aria-label="Izquierda">◀</button>
+    <button type="button" data-key="1">1</button>
+    <button type="button" data-key="2">2</button>
+    <button type="button" data-key="3">3</button>
+    <button type="button" data-key="4">4</button>
+    <button type="button" data-key="p" aria-label="Pausa">P</button>
+    <button type="button" data-key="d" data-repeat aria-label="Derecha">▶</button>
+  </div>
+  <noscript>El emulador necesita JavaScript. También podés bajar el ejecutable.</noscript>
+</main>
+<footer>
+  <p>Assembler x86-64. Esta página ejecuta el mismo binario que corre en Linux.</p>
+  <nav aria-label="Descargas y código">
+    <a href="tragabolas.exe" download>Windows</a>
+    <a href="tragabolas" download>Linux</a>
+    <a href="https://github.com/LorenGrz/TragaBolas">Código</a>
+  </nav>
+</footer>
+</body>
+</html>

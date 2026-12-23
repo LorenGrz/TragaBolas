@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # nasm con -w+all -Werror hace de lint.
+      - run: scripts/build.sh site
+      - run: node --test tests/game.test.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tragabolas
+          path: |
+            build/tragabolas
+            build/tragabolas.exe
