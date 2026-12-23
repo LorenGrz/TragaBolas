@@ -1,0 +1,36 @@
+# build output
+build/
+dist/
+out/
+*.o
+*.obj
+*.exe
+
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+
+# logs & caches
+*.log
+.cache/
+tmp/
+.scratch/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
